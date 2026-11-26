@@ -1,6 +1,6 @@
 import { Component } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
-import { LogementCard } from './component/logement-card/logement-card';
+import { LogementCard, Logement } from './component/logement-card/logement-card';
 
 @Component({
   imports: [RouterOutlet, LogementCard],
@@ -10,5 +10,14 @@ import { LogementCard } from './component/logement-card/logement-card';
 })
 export class App {
   protected readonly nomApp = "LocalHabitats";
-  protected readonly slogan = "Touver votre logement au Burkina Faso";
+  protected readonly slogan = "Trouver votre logement au Burkina Faso";
+
+  protected readonly logementTest: Logement = {
+    titre: "Villa moderne F4",
+    quartier: "Ouaga 2000",
+    ville: "Ouagadougou",
+    chambres: 3,
+    surface: 140,
+    prixMensuel: 250000
+  };
 }

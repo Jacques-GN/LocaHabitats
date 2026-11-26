@@ -1,9 +1,19 @@
-import { Component } from '@angular/core';
+import { Component, Input } from '@angular/core';
+
+export interface Logement {
+  titre: string;
+  quartier: string;
+  ville: string;
+  chambres: number;
+  surface: number;
+  prixMensuel: number;
+}
 
 @Component({
-  imports: [],
   selector: 'app-logement-card',
-  styleUrl: './logement-card.css',
   templateUrl: './logement-card.html',
+  styleUrl: './logement-card.css'
 })
-export class LogementCard {}
+export class LogementCard {
+  @Input({ required: true }) logement!: Logement;
+}

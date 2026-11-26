@@ -1,16 +1,16 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
-import { LogemeTCard } from './logeme-t-card';
+import { LogementCard } from './logement-card';
 
-describe('LogemeTCard', () => {
-  let component: LogemeTCard;
-  let fixture: ComponentFixture<LogemeTCard>;
+describe('LogementCard', () => {
+  let component: LogementCard;
+  let fixture: ComponentFixture<LogementCard>;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [LogemeTCard],
+      imports: [LogementCard],
     }).compileComponents();
 
-    fixture = TestBed.createComponent(LogemeTCard);
+    fixture = TestBed.createComponent(LogementCard);
     component = fixture.componentInstance;
     await fixture.whenStable();
   });

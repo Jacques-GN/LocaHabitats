@@ -1,5 +1,5 @@
-<article class="carte">
-    <h2>{{logement.titre}}</h2>
+<article class="carte" [class.indisponible] ="!logement.disponible">
+    <h1>{{ logement.titre }}</h1>
     <p class ="Lieu"> 
         {{logement.quartier}},
         {{logement.ville}} 
@@ -10,4 +10,8 @@
     <p class="prix">
         {{logement.prixMensuel}} FCFA / mois
     </p>
+
+    <button type="button" [disabled]="!logement.disponible">
+        {{ logement.disponible? 'voir les details':'Indisponible'}}
+    </button>
 </article>

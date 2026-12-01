@@ -1,19 +1,14 @@
 import { Component, Input } from '@angular/core';
-
-export interface Logement {
-  titre: string;
-  quartier: string;
-  ville: string;
-  chambres: number;
-  surface: number;
-  prixMensuel: number;
-}
+import { Logement } from '../../models/logement.model';
+import { LOGEMENTS } from '../../data/logements.mock';
 
 @Component({
+  imports:[],
   selector: 'app-logement-card',
   templateUrl: './logement-card.html',
   styleUrl: './logement-card.css'
 })
 export class LogementCard {
-  @Input({ required: true }) logement!: Logement;
+  // @Input({ required: true }) logement!: Logement;
+  protected readonly logement:Logement=LOGEMENTS[0];
 }

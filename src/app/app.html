@@ -1,8 +1,7 @@
-<header>
-  <h1>{{ nomApp }}</h1>
-  <p>{{ slogan }}</p>
-</header>
+<app-header/>
 
-<app-logement-card [logement]="logementTest"></app-logement-card>
+<main class="logements">
+  <app-logement-card/>
+</main>
 
-<router-outlet></router-outlet>
+<router-outlet/>

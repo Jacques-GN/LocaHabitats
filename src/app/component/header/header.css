@@ -1,0 +1,17 @@
+.entete{
+    background : #0f5132;
+    color: white;
+    padding: 1.5rem 2rem;
+    font-weight : bold;
+
+}
+
+.entete h1{
+    margin: 0;
+    font-weight : bold;
+}
+
+.entete p{
+    margin: 0.25rem 0 0;
+    opacity: 0.85;
+}

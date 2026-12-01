@@ -1,59 +1,38 @@
-# LocalHabitats
+# LocaHabitats
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.3.0.
+**LocaHabitats** est un projet réalisé dans le cadre d’une formation frontend. Il a pour objectif de concevoir une interface de recherche de logements au Burkina Faso.
 
-## Development server
+> 🚧 **Projet en cours de développement** — les fonctionnalités et le contenu sont encore en construction.
 
-To start a local development server, run:
+## À propos
 
-```bash
-ng serve
-```
+Le projet explore la création d’une application web qui permettra de présenter des logements et leurs informations principales, comme la ville, le quartier, la surface et le prix mensuel. L’interface est développée progressivement au fil de la formation.
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+## Technologies
 
-## Code scaffolding
+- Angular
+- TypeScript
+- Tailwind CSS
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+## Lancer le projet en local
 
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+Prérequis : [Node.js](https://nodejs.org/) et npm.
 
 ```bash
-ng generate --help
+npm install
+npm start
 ```
 
-## Building
+Une fois le serveur démarré, ouvrez [http://localhost:4200](http://localhost:4200) dans votre navigateur. L’application se recharge automatiquement après les modifications des fichiers source.
 
-To build the project run:
+## Commandes utiles
 
 ```bash
-ng build
+npm start   # Lance le serveur de développement
+npm run build   # Compile l’application
+npm test    # Lance les tests
 ```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+## État du projet
 
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+Le développement est en cours dans le cadre de la formation frontend. Cette première version sert de base à la réalisation de l’interface ; le périmètre et les fonctionnalités évolueront au fil des travaux.

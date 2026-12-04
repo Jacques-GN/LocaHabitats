@@ -1,17 +1,16 @@
-<article class="carte" [class.indisponible] ="!logement.disponible">
-    <h1>{{ logement.titre }}</h1>
-    <p class ="Lieu"> 
-        {{logement.quartier}},
-        {{logement.ville}} 
-    </p>
-    <p>
-        {{logement.chambres}} chambre(s) à {{logement.surface}} m²
-    </p>
-    <p class="prix">
-        {{logement.prixMensuel}} FCFA / mois
-    </p>
+<article class="carte" [class.indisponible]="!logement().disponible">
+  <h2>{{ logement().titre }}</h2>
+  <p class="lieu">{{ logement().quartier }}, {{ logement().ville }}</p>
+  <p>{{ logement().chambres }} chambre(s) · {{ logement().surface }} m²</p>
+  <p class="prix">{{ logement().prixMensuel }} FCFA / mois</p>
+  <p>{{ logement().meuble ? 'Meublé' : 'Non meublé' }}</p>
 
-    <button type="button" [disabled]="!logement.disponible">
-        {{ logement.disponible? 'voir les details':'Indisponible'}}
+  <div class="actions">
+    <button type="button" class="favori" (click)="basculerFavori()">
+      {{ estFavori ? '♥ Favori' : '♡ Ajouter aux favoris' }}
     </button>
+    <button type="button" [disabled]="!logement().disponible" (click)="voirDetails()">
+      {{ logement().disponible ? 'Voir les détails' : 'Indisponible' }}
+    </button>
+  </div>
 </article>

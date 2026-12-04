@@ -1,7 +1,17 @@
-<app-header/>
+<!-- app.html -->
 
-<main class="logements">
-  <app-logement-card/>
+<app-header />
+
+<main class="page">
+  <p class="selection">
+    Dernier logement consulté : {{ logementChoisi?.titre ?? 'aucun' }}
+  </p>
+
+  <section class="grille">
+    @for (logement of logements; track logement.id) {
+      <app-logement-card [logement]="logement" (selectionne)="onChoisi($event)" />
+    }
+  </section>
 </main>
 
-<router-outlet/>
+<router-outlet />

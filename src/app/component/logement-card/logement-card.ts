@@ -1,14 +1,26 @@
-import { Component, Input } from '@angular/core';
+import { Component, input, output } from '@angular/core';
 import { Logement } from '../../models/logement.model';
-import { LOGEMENTS } from '../../data/logements.mock';
 
 @Component({
-  imports:[],
   selector: 'app-logement-card',
+  imports: [],
   templateUrl: './logement-card.html',
-  styleUrl: './logement-card.css'
+  styleUrl: './logement-card.css',
 })
 export class LogementCard {
-  // @Input({ required: true }) logement!: Logement;
-  protected readonly logement:Logement=LOGEMENTS[0];
+  // reçu du parent (étape 5)
+  readonly logement = input.required<Logement>();
+
+  // envoyé au parent (étape 6)
+  readonly selectionne = output<Logement>();
+
+  protected estFavori = false;
+
+  protected basculerFavori(): void {
+    this.estFavori = !this.estFavori;
+  }
+
+  protected voirDetails(): void {
+    this.selectionne.emit(this.logement());
+  }
 }

@@ -1,1 +1,0 @@
-{"root":["./src/main.ts","./src/app/app.config.ts","./src/app/app.routes.ts","./src/app/app.ts","./src/app/component/header/header.ts","./src/app/component/logement-card/logement-card.ts","./src/app/data/logements.mock.ts","./src/app/models/logement.model.ts"],"version":"6.0.3"}

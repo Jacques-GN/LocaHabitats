@@ -3,38 +3,61 @@
   border-radius: 12px;
   padding: 16px;
   max-width: 360px;
+  width: 100%;
+  box-sizing: border-box;
   background: white;
   box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
-  margin: 12px; 
+  margin: 12px;
 }
-.lieu { color: #666; }
+
+.lieu {
+  color: #666;
+}
+
 .prix {
   font-weight: bold;
   color: #0f5132;
 }
 
 .carte p {
-   margin: 0.25rem 0; 
-  }
-.indisponible { 
-  opacity: 0.6; 
+  margin: 0.25rem 0;
+}
+
+.indisponible {
+  opacity: 0.6;
   color: red;
 }
-.actions { 
-  display: flex; 
-  gap: 0.5rem; 
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
   margin-top: 0.75rem;
 }
-button { 
+
+button {
   padding: 0.4rem 0.8rem;
   border: 1px solid #0f5132;
-  border-radius: 6px; 
-  background: white; 
+  border-radius: 6px;
+  background: white;
   color: #0f5132;
-  cursor: pointer; 
+  cursor: pointer;
 }
-button:disabled { 
-  border-color: #aaa; 
+
+button:disabled {
+  border-color: #aaa;
   color: #888;
-  cursor: not-allowed; 
+  cursor: not-allowed;
+}
+
+/* Adaptation mobile */
+@media (max-width: 600px) {
+  .carte {
+    max-width: 100%;
+    margin: 8px 0;
+  }
+
+  .actions {
+    flex-direction: column;
+  }
 }

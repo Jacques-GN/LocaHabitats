@@ -1,6 +1,15 @@
-/* .logements {
-  display: flex;
-  flex-wrap: wrap;
+/* app.css */
+.page {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1.5rem 2rem;
+}
+.selection {
+  font-style: italic;
+  color: #444;
+}
+.grille {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
   gap: 1rem;
-  align-items: flex-start;
-} */
+}
